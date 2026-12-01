@@ -192,7 +192,7 @@ engineer.whatIDo();
 <details>
 <summary><strong>📦 npm libraries & utilities</strong> · 14</summary>
 
-- **[webslm](https://github.com/maxgfr/webslm)**: Runs small Hugging Face language models in the browser, Node or a server (Rust/WASM).
+- **[webslm](https://github.com/maxgfr/webslm)**: Runs small Hugging Face language models in the browser, Node or a server (Rust/WASM). · [demo](https://maxgfr.github.io/webslm)
 - **[regressio](https://github.com/maxgfr/regressio)**: Zero-dependency TypeScript regression and stats library, with a Rust/WASM engine. · [demo](https://maxgfr.github.io/regressio/)
 - **[similarities](https://github.com/maxgfr/similarities)**: Find similarities between arrays. · [npm](https://www.npmjs.com/package/similarities)
 - **[condorcet-winner](https://github.com/maxgfr/condorcet-winner)**: Condorcet voting algorithm in TypeScript. · [npm](https://www.npmjs.com/package/condorcet-winner)
