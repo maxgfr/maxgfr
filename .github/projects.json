@@ -35,6 +35,7 @@
       "title_fr": "🤖 IA & outils de dev",
       "title_en": "🤖 AI & dev tooling",
       "repos": [
+        "neoteny",
         "feelc",
         "nuee",
         "codeindex",
@@ -156,6 +157,7 @@
       "title_fr": "📦 Bibliothèques npm & utilitaires",
       "title_en": "📦 npm libraries & utilities",
       "repos": [
+        "webslm",
         "regressio",
         "similarities",
         "condorcet-winner",
@@ -693,6 +695,14 @@
     "eau": {
       "fr": "Rappels d'hydratation fluides et sonores au rythme de ton corps, sans compte ni pistage.",
       "en": "Fluid, acoustic hydration reminders tuned to your body's rhythm, no account, no tracking."
+    },
+    "webslm": {
+      "fr": "Fait tourner de petits modèles de langage Hugging Face dans le navigateur, Node ou un serveur (Rust/WASM).",
+      "en": "Runs small Hugging Face language models in the browser, Node or a server (Rust/WASM)."
+    },
+    "neoteny": {
+      "fr": "Un petit modèle de langage qui continue d'apprendre en vivant, dans le navigateur.",
+      "en": "A small language model that keeps learning as it lives, in the browser."
     }
   }
 }
