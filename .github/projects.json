@@ -158,6 +158,7 @@
       "title_en": "📦 npm libraries & utilities",
       "repos": [
         "webslm",
+        "pqbox",
         "regressio",
         "similarities",
         "condorcet-winner",
@@ -423,6 +424,10 @@
     "crible": {
       "fr": "Screener d'actions auto-hébergé aux scores transparents, sans clé d'API.",
       "en": "Self-hosted stock screener with transparent scores, no API keys."
+    },
+    "pqbox": {
+      "fr": "Chiffrement et signatures post-quantiques pour Rust, Python et JS.",
+      "en": "Post-quantum encryption and signatures for Rust, Python and JS."
     },
     "regressio": {
       "fr": "Bibliothèque TypeScript zéro-dépendance de régression et stats, moteur Rust/WASM.",
