@@ -71,7 +71,7 @@ engineer.whatIDo();
 <details>
 <summary><strong>🤖 AI & dev tooling</strong> · 17</summary>
 
-- **[neoteny](https://github.com/maxgfr/neoteny)**: A small language model that keeps learning as it lives, in the browser.
+- **[neoteny](https://github.com/maxgfr/neoteny)**: A small language model that keeps learning as it lives, in the browser. · [demo](https://maxgfr.github.io/neoteny/)
 - **[feelc](https://github.com/maxgfr/feelc)**: Business rules engine in Go: an LLM writes the rules, the engine proves and runs them. · [demo](https://maxgfr.github.io/feelc/)
 - **[nuee](https://github.com/maxgfr/nuee)**: Turns a group's laptops and phones into a private, short-lived cloud from one link. · [demo](https://maxgfr.github.io/nuee/)
 - **[codeindex](https://github.com/maxgfr/codeindex)**: Zero-dependency repo indexer: symbols, imports and link graph, as a CLI and MCP server. · [demo](https://maxgfr.github.io/codeindex/)
