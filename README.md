@@ -238,4 +238,13 @@ engineer.whatIDo();
 - **[maxgfr.github.io](https://github.com/maxgfr/maxgfr.github.io)**: Source of my personal website. · [demo](https://maxgfr.github.io/)
 
 </details>
+
+<details>
+<summary><strong>🆕 Uncategorized</strong> · 3</summary>
+
+- **[dsfr-mcp](https://github.com/maxgfr/dsfr-mcp)**: MCP server to expose DSFR docs and examples · [site](https://dsfr-mcp.onrender.com/mcp)
+- **[harn](https://github.com/maxgfr/harn)**: Ultra-light coding agent in one small Rust binary: four tools, a 200-word prompt, any model by API key, your ChatGPT plan or the official Claude Code CLI
+- **[ultra11y](https://github.com/maxgfr/ultra11y)**: Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report, or author/review accessible markup. Zero-dependency static engine + agent judgment, with anti-hallucination check/verify gates.
+
+</details>
 <!-- PROJECTS:END -->
