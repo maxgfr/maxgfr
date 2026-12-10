@@ -311,8 +311,8 @@
       "en": "Tells you which LLM quantization fits your machine and how fast it runs, before downloading (Rust)."
     },
     "harn": {
-      "fr": "Un agent de code minimal en un petit binaire, avec n'importe quel modèle ou ton abonnement ChatGPT (Rust).",
-      "en": "Minimal coding agent in one small binary, with any model or your ChatGPT plan (Rust)."
+      "fr": "Un agent de code minimal en un petit binaire : un shell, un contexte éditable et un compteur pour le modèle, avec tes modèles, ton abonnement ChatGPT ou le CLI Claude (Rust).",
+      "en": "Minimal coding agent in one small binary: a shell, editable context and a meter for the model, with your models, ChatGPT plan or the Claude CLI (Rust)."
     },
     "secretgate": {
       "fr": "Pare-feu local qui masque tes secrets aux agents de code avant qu'ils n'atteignent le LLM.",
