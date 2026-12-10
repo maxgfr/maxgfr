@@ -71,7 +71,7 @@ engineer.whatIDo();
 <details>
 <summary><strong>🤖 AI & dev tooling</strong> · 18</summary>
 
-- **[harn](https://github.com/maxgfr/harn)**: Minimal coding agent in one small binary, with any model or your ChatGPT plan (Rust). · [demo](https://maxgfr.github.io/harn/)
+- **[harn](https://github.com/maxgfr/harn)**: Minimal coding agent in one small binary: a shell, editable context and a meter for the model, with your models, ChatGPT plan or the Claude CLI (Rust). · [demo](https://maxgfr.github.io/harn/)
 - **[neoteny](https://github.com/maxgfr/neoteny)**: A small language model that keeps learning as it lives, in the browser. · [demo](https://maxgfr.github.io/neoteny/)
 - **[feelc](https://github.com/maxgfr/feelc)**: Business rules engine in Go: an LLM writes the rules, the engine proves and runs them. · [demo](https://maxgfr.github.io/feelc/)
 - **[nuee](https://github.com/maxgfr/nuee)**: Turns a group's laptops and phones into a private, short-lived cloud from one link. · [demo](https://maxgfr.github.io/nuee/)
