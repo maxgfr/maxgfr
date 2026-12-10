@@ -69,8 +69,9 @@ engineer.whatIDo();
 </details>
 
 <details>
-<summary><strong>🤖 AI & dev tooling</strong> · 17</summary>
+<summary><strong>🤖 AI & dev tooling</strong> · 18</summary>
 
+- **[harn](https://github.com/maxgfr/harn)**: Minimal coding agent in one small binary, with any model or your ChatGPT plan (Rust). · [demo](https://maxgfr.github.io/harn/)
 - **[neoteny](https://github.com/maxgfr/neoteny)**: A small language model that keeps learning as it lives, in the browser. · [demo](https://maxgfr.github.io/neoteny/)
 - **[feelc](https://github.com/maxgfr/feelc)**: Business rules engine in Go: an LLM writes the rules, the engine proves and runs them. · [demo](https://maxgfr.github.io/feelc/)
 - **[nuee](https://github.com/maxgfr/nuee)**: Turns a group's laptops and phones into a private, short-lived cloud from one link. · [demo](https://maxgfr.github.io/nuee/)
@@ -240,10 +241,9 @@ engineer.whatIDo();
 </details>
 
 <details>
-<summary><strong>🆕 Uncategorized</strong> · 3</summary>
+<summary><strong>🆕 Uncategorized</strong> · 2</summary>
 
 - **[dsfr-mcp](https://github.com/maxgfr/dsfr-mcp)**: MCP server to expose DSFR docs and examples · [site](https://dsfr-mcp.onrender.com/mcp)
-- **[harn](https://github.com/maxgfr/harn)**: Ultra-light coding agent in one small Rust binary: four tools, a 200-word prompt, any model by API key, your ChatGPT plan or the official Claude Code CLI
 - **[ultra11y](https://github.com/maxgfr/ultra11y)**: Audit HTML/CSS/JSX against WCAG 2.2 AA and produce a dated compliance report, or author/review accessible markup. Zero-dependency static engine + agent judgment, with anti-hallucination check/verify gates.
 
 </details>
