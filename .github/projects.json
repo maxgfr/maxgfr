@@ -35,6 +35,7 @@
       "title_fr": "🤖 IA & outils de dev",
       "title_en": "🤖 AI & dev tooling",
       "repos": [
+        "harn",
         "neoteny",
         "feelc",
         "nuee",
@@ -308,6 +309,10 @@
     "sift": {
       "fr": "Dit quelle quantization d'un LLM tient sur ta machine et à quelle vitesse, avant téléchargement (Rust).",
       "en": "Tells you which LLM quantization fits your machine and how fast it runs, before downloading (Rust)."
+    },
+    "harn": {
+      "fr": "Un agent de code minimal en un petit binaire, avec n'importe quel modèle ou ton abonnement ChatGPT (Rust).",
+      "en": "Minimal coding agent in one small binary, with any model or your ChatGPT plan (Rust)."
     },
     "secretgate": {
       "fr": "Pare-feu local qui masque tes secrets aux agents de code avant qu'ils n'atteignent le LLM.",
