@@ -239,4 +239,11 @@ engineer.whatIDo();
 - **[maxgfr.github.io](https://github.com/maxgfr/maxgfr.github.io)**: Source of my personal website. · [demo](https://maxgfr.github.io/)
 
 </details>
+
+<details>
+<summary><strong>🆕 Uncategorized</strong> · 1</summary>
+
+- **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)**: Mattermost from the terminal: mark everything as read, clean up messages, channels and teams, send, search and export.
+
+</details>
 <!-- PROJECTS:END -->
