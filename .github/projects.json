@@ -67,6 +67,7 @@
         "web-watcher",
         "package-checker.sh",
         "github-helpers",
+        "mattermost-helpers",
         "copyable-pdf",
         "manga-anim",
         "otpx",
@@ -349,6 +350,10 @@
     "github-helpers": {
       "fr": "Scripts de maintenance GitHub : unstar en masse, clone d'org, nettoyage des forks, etc.",
       "en": "GitHub maintenance scripts: bulk unstar, org clone, fork cleanup and more."
+    },
+    "mattermost-helpers": {
+      "fr": "Mattermost dans le terminal : tout marquer comme lu, nettoyer, envoyer et exporter.",
+      "en": "Mattermost from the terminal: mark all as read, clean up, send and export."
     },
     "copyable-pdf": {
       "fr": "Rend les PDF scannés et photos cherchables et copiables, avec un OCR local.",

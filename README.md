@@ -93,7 +93,7 @@ engineer.whatIDo();
 </details>
 
 <details>
-<summary><strong>🛠️ CLIs & system tools</strong> · 14</summary>
+<summary><strong>🛠️ CLIs & system tools</strong> · 15</summary>
 
 - **[andro](https://github.com/maxgfr/andro)**: Run Android apps from the macOS terminal on a disposable emulator (Rust).
 - **[brutifi](https://github.com/maxgfr/brutifi)**: WiFi security testing tool in Rust, for learning and authorized audits.
@@ -103,6 +103,7 @@ engineer.whatIDo();
 - **[web-watcher](https://github.com/maxgfr/web-watcher)**: Bash script that watches APIs and websites and notifies you on changes.
 - **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)**: Scans JS projects for vulnerable npm packages.
 - **[github-helpers](https://github.com/maxgfr/github-helpers)**: GitHub maintenance scripts: bulk unstar, org clone, fork cleanup and more.
+- **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)**: Mattermost from the terminal: mark all as read, clean up, send and export.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)**: Makes scanned PDFs and photos searchable and copyable with local OCR.
 - **[manga-anim](https://github.com/maxgfr/manga-anim)**: Turns manga pages into narrated videos, locally on Apple Silicon (Rust). · [demo](https://maxgfr.github.io/manga-anim/)
 - **[otpx](https://github.com/maxgfr/otpx)**: Your 2FA codes in the terminal and the browser, encrypted and synced (Rust). · [demo](https://maxgfr.github.io/otpx/)
@@ -237,13 +238,6 @@ engineer.whatIDo();
 - **[homebrew-tap](https://github.com/maxgfr/homebrew-tap)**: Homebrew tap for my CLI tools.
 - **[michel-golfier](https://github.com/maxgfr/michel-golfier)**: Source of a writer's website. · [site](https://www.michelgolfier.fr)
 - **[maxgfr.github.io](https://github.com/maxgfr/maxgfr.github.io)**: Source of my personal website. · [demo](https://maxgfr.github.io/)
-
-</details>
-
-<details>
-<summary><strong>🆕 Uncategorized</strong> · 1</summary>
-
-- **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)**: Mattermost from the terminal: mark everything as read, clean up messages, channels and teams, send, search and export.
 
 </details>
 <!-- PROJECTS:END -->
