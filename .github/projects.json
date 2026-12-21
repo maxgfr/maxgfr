@@ -36,7 +36,6 @@
       "title_en": "🤖 AI & dev tooling",
       "repos": [
         "harn",
-        "neoteny",
         "feelc",
         "nuee",
         "codeindex",
@@ -51,7 +50,14 @@
         "codexify",
         "git-pilot",
         "git-recap",
-        "llm-models",
+        "llm-models"
+      ]
+    },
+    {
+      "title_fr": "🔬 Recherche",
+      "title_en": "🔬 Research",
+      "repos": [
+        "neoteny",
         "skycmd"
       ]
     },
@@ -185,14 +191,6 @@
         "github-change-json",
         "github-commit-push-file",
         "github-multi-deployments"
-      ]
-    },
-    {
-      "title_fr": "🚀 Starters & templates",
-      "title_en": "🚀 Starters & templates",
-      "repos": [
-        "typescript-swc-starter",
-        "typescript-react-lib-swc"
       ]
     },
     {
@@ -506,14 +504,6 @@
     "github-multi-deployments": {
       "fr": "GitHub Action pour gérer les déploiements sur plusieurs environnements.",
       "en": "GitHub Action to manage deployments across environments."
-    },
-    "typescript-swc-starter": {
-      "fr": "Starter TypeScript + SWC minimaliste pour paquets CJS et ESM.",
-      "en": "Minimal TypeScript + SWC starter for CJS and ESM packages."
-    },
-    "typescript-react-lib-swc": {
-      "fr": "Starter TypeScript + SWC minimaliste pour bibliothèques de composants React.",
-      "en": "Minimal TypeScript + SWC starter for React component libraries."
     },
     "leboncoin-cdp": {
       "fr": "Publie et gère tes annonces Leboncoin depuis du markdown, sans détection de bot.",
