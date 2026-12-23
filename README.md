@@ -116,7 +116,7 @@ engineer.whatIDo();
 - **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)**: Mattermost from the terminal: mark all as read, clean up, send and export.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)**: Makes scanned PDFs and photos searchable and copyable with local OCR.
 - **[manga-anim](https://github.com/maxgfr/manga-anim)**: Turns manga pages into narrated videos, locally on Apple Silicon (Rust). · [site](https://manga-anim.maxgfr.fr/)
-- **[otpx](https://github.com/maxgfr/otpx)**: Your 2FA codes in the terminal and the browser, encrypted and synced (Rust). · [demo](https://maxgfr.github.io/otpx/)
+- **[otpx](https://github.com/maxgfr/otpx)**: Your 2FA codes in the terminal and the browser, encrypted and synced (Rust). · [site](https://otpx.maxgfr.fr/)
 - **[ratio-master](https://github.com/maxgfr/ratio-master)**: Torrent ratio tool that talks to BitTorrent trackers.
 - **[unsleep](https://github.com/maxgfr/unsleep)**: Tiny executable that keeps the machine awake. · [npm](https://www.npmjs.com/package/unsleep)
 - **[leboncoin-cdp](https://github.com/maxgfr/leboncoin-cdp)**: Publish and manage your Leboncoin listings from markdown, without bot detection.
@@ -129,18 +129,18 @@ engineer.whatIDo();
 - **[today](https://github.com/maxgfr/today)**: Daily to-do list where unfinished tasks wait for your decision. Private, offline. · [site](https://today.maxgfr.fr/)
 - **[nook](https://github.com/maxgfr/nook)**: Encrypted, local-first Notion in the browser, with zero network requests. · [demo](https://maxgfr.github.io/nook/)
 - **[basilico](https://github.com/maxgfr/basilico)**: Pomodoro timer with tasks and stats, as a PWA and Chrome extension. No tracking. · [site](https://basilico.maxgfr.fr/)
-- **[cadence](https://github.com/maxgfr/cadence)**: Training log for any sport, on your phone. · [demo](https://maxgfr.github.io/cadence/)
+- **[cadence](https://github.com/maxgfr/cadence)**: Training log for any sport, on your phone. · [site](https://cadence.maxgfr.fr/)
 - **[tick](https://github.com/maxgfr/tick)**: Timers, stopwatch, intervals, metronome and alarms in the browser. · [site](https://tick.maxgfr.fr/)
 - **[tok](https://github.com/maxgfr/tok)**: Counts rallies and keeps score from your phone's mic and camera (ping-pong, volley…). · [site](https://tok.maxgfr.fr/)
 - **[lastdone](https://github.com/maxgfr/lastdone)**: Recurring reminders you talk to, powered by an LLM running in the browser. · [site](https://lastdone.maxgfr.fr/)
 - **[bracketeer](https://github.com/maxgfr/bracketeer)**: Tournament engine for any sport: brackets, leagues, groups, Elo. In the browser. · [site](https://bracketeer.maxgfr.fr/)
-- **[regie](https://github.com/maxgfr/regie)**: Watch several streams at once (Twitch, YouTube, Kick…), no account. · [demo](https://maxgfr.github.io/regie/)
+- **[regie](https://github.com/maxgfr/regie)**: Watch several streams at once (Twitch, YouTube, Kick…), no account. · [site](https://regie.maxgfr.fr/)
 - **[ephemeral](https://github.com/maxgfr/ephemeral)**: Live reactions, polls and Q&A over WebRTC, with no backend. · [site](https://ephemeral.maxgfr.fr/)
-- **[murmur](https://github.com/maxgfr/murmur)**: AI chat bubble that answers from your site's own pages. One script tag. · [demo](https://maxgfr.github.io/murmur/)
-- **[notabot](https://github.com/maxgfr/notabot)**: Open source, transparent bot detection with no backend. · [demo](https://maxgfr.github.io/notabot/)
+- **[murmur](https://github.com/maxgfr/murmur)**: AI chat bubble that answers from your site's own pages. One script tag. · [site](https://murmur.maxgfr.fr/)
+- **[notabot](https://github.com/maxgfr/notabot)**: Open source, transparent bot detection with no backend. · [site](https://notabot.maxgfr.fr/)
 - **[veil](https://github.com/maxgfr/veil)**: Private P2P rooms for chat, files and calls, end-to-end encrypted. · [demo](https://maxgfr.github.io/veil/)
 - **[hush](https://github.com/maxgfr/hush)**: Post-quantum encrypted messaging and file sharing, no account. · [demo](https://maxgfr.github.io/hush/)
-- **[agora](https://github.com/maxgfr/agora)**: Anonymous, encrypted polls: one person, one vote. No server. · [demo](https://maxgfr.github.io/agora/)
+- **[agora](https://github.com/maxgfr/agora)**: Anonymous, encrypted polls: one person, one vote. No server. · [site](https://agora.maxgfr.fr/)
 - **[obscura](https://github.com/maxgfr/obscura)**: Private recording studio in the browser, OBS-style. · [demo](https://maxgfr.github.io/obscura/)
 - **[nubes](https://github.com/maxgfr/nubes)**: Your own cloud in a GitHub repo: drop files anywhere, sync folders. · [demo](https://maxgfr.github.io/nubes/)
 - **[stepcast](https://github.com/maxgfr/stepcast)**: Record your screen and AI turns it into an interactive demo. · [site](https://stepcast.maxgfr.fr/)
@@ -148,7 +148,7 @@ engineer.whatIDo();
 - **[toolbelt](https://github.com/maxgfr/toolbelt)**: 100+ small tools in the browser, for devs and everyday life. · [demo](https://maxgfr.github.io/toolbelt/)
 - **[calorie-ai-tracker](https://github.com/maxgfr/calorie-ai-tracker)**: AI calorie tracker: describe, snap or say a meal and get calories and macros. No account. · [site](https://calorie-ai-tracker.maxgfr.fr/)
 - **[goodscan](https://github.com/maxgfr/goodscan)**: Open, sourced food and cosmetics scanner, Yuka-style: scan a barcode, get a score you can check. · [site](https://goodscan.maxgfr.fr/)
-- **[medoc-ai](https://github.com/maxgfr/medoc-ai)**: Scan a medicine box and read its official leaflet, even offline, with optional AI. · [demo](https://maxgfr.github.io/medoc-ai/)
+- **[medoc-ai](https://github.com/maxgfr/medoc-ai)**: Scan a medicine box and read its official leaflet, even offline, with optional AI. · [site](https://medoc-ai.maxgfr.fr/)
 - **[spots](https://github.com/maxgfr/spots)**: Map notebook for your favorite places, Mapstr-style, entirely in the browser. · [site](https://spots.maxgfr.fr/)
 - **[ways](https://github.com/maxgfr/ways)**: Map to get around, Google Maps-style, on open data: transit, bike, walking, even offline. · [site](https://ways.maxgfr.fr/)
 - **[sealbin](https://github.com/maxgfr/sealbin)**: Encrypted pastebin in the browser, no account. · [site](https://sealbin.maxgfr.fr/)
@@ -156,18 +156,18 @@ engineer.whatIDo();
 - **[amphi](https://github.com/maxgfr/amphi)**: Turn your lectures into summaries, quizzes and flashcards with AI. · [site](https://amphi.maxgfr.fr/)
 - **[aparte](https://github.com/maxgfr/aparte)**: Private, encrypted AI chat in the browser, with your keys or local models. · [demo](https://maxgfr.github.io/aparte/)
 - **[slotmatch](https://github.com/maxgfr/slotmatch)**: Find a meeting slot across people and time zones. · [site](https://slotmatch.maxgfr.fr/)
-- **[pdfvault](https://github.com/maxgfr/pdfvault)**: PDF toolbox that never uploads your files: compress, merge, sign, OCR… · [demo](https://maxgfr.github.io/pdfvault/)
+- **[pdfvault](https://github.com/maxgfr/pdfvault)**: PDF toolbox that never uploads your files: compress, merge, sign, OCR… · [site](https://pdfvault.maxgfr.fr/)
 - **[pixvault](https://github.com/maxgfr/pixvault)**: Photo toolbox that never uploads your photos, with on-device AI. · [demo](https://maxgfr.github.io/pixvault/)
 - **[verbatim](https://github.com/maxgfr/verbatim)**: Transcribe and edit audio and video in the browser, nothing uploaded. · [site](https://verbatim.maxgfr.fr/)
 - **[sealoffice](https://github.com/maxgfr/sealoffice)**: Encrypted Word, Excel and PowerPoint editor in the browser. · [demo](https://maxgfr.github.io/sealoffice)
 - **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)**: Analyze CSV files with AI, in the browser. · [site](https://csv-ai-analyzer.maxgfr.fr/)
 - **[db-schema-viewer](https://github.com/maxgfr/db-schema-viewer)**: Visualize and analyze a database schema from SQL, in the browser. · [site](https://db-schema-viewer.maxgfr.fr/)
-- **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)**: Rental property ROI calculator. · [demo](https://maxgfr.github.io/real-estate-calculator)
+- **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)**: Rental property ROI calculator. · [site](https://real-estate-calculator.maxgfr.fr/)
 - **[genpass](https://github.com/maxgfr/genpass)**: Password generator and encrypted vault that works offline. · [site](https://genpass.maxgfr.fr/)
 - **[loyalty-card-vault](https://github.com/maxgfr/loyalty-card-vault)**: Offline app for your loyalty cards, encrypted. · [site](https://loyalty-card-vault.maxgfr.fr/)
 - **[omnilingo](https://github.com/maxgfr/omnilingo)**: Desktop language learning app with an AI tutor.
 - **[feedreel](https://github.com/maxgfr/feedreel)**: Generates daily short videos and publishes them to Shorts, TikTok and Reels.
-- **[troupe](https://github.com/maxgfr/troupe)**: Self-hosted studio for short AI videos. · [demo](https://maxgfr.github.io/troupe/)
+- **[troupe](https://github.com/maxgfr/troupe)**: Self-hosted studio for short AI videos. · [site](https://troupe.maxgfr.fr/)
 - **[release-notes-finder](https://github.com/maxgfr/release-notes-finder)**: Find npm package versions with their release notes. · [site](https://release-notes-finder.maxgfr.fr/)
 - **[kanbo](https://github.com/maxgfr/kanbo)**: Local-first kanban, sprints and roadmap, with a git repo as backend. · [site](https://kanbo.maxgfr.fr/)
 - **[unmark](https://github.com/maxgfr/unmark)**: Removes watermarks from text and images, in the browser. · [demo](https://maxgfr.github.io/unmark/)
@@ -236,7 +236,7 @@ engineer.whatIDo();
 <details>
 <summary><strong>🧩 Other</strong> · 4</summary>
 
-- **[awesome-stars](https://github.com/maxgfr/awesome-stars)**: My GitHub stars, sorted and rebuilt daily by starsmith. · [demo](https://maxgfr.github.io/awesome-stars/)
+- **[awesome-stars](https://github.com/maxgfr/awesome-stars)**: My GitHub stars, sorted and rebuilt daily by starsmith. · [site](https://awesome-stars.maxgfr.fr/)
 - **[homebrew-tap](https://github.com/maxgfr/homebrew-tap)**: Homebrew tap for my CLI tools.
 - **[michel-golfier](https://github.com/maxgfr/michel-golfier)**: Source of a writer's website. · [site](https://www.michelgolfier.fr)
 - **[maxgfr.github.io](https://github.com/maxgfr/maxgfr.github.io)**: Source of my personal website. · [demo](https://maxgfr.github.io/)
