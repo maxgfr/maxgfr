@@ -3,7 +3,10 @@
 ```typescript
 
 abstract class AbstractEngineer {
+    protected product(): void {}
     protected coding(): void {}
+    protected devops(): void {}
+    protected ai(): void {}
     protected learning(): void {}
     protected problemSolving(): void {}
 }
@@ -27,6 +30,7 @@ class ConcreteEngineer extends AbstractEngineer {
     }
 
     public whatIDo(): void {
+        console.log('I shape the product, write the code, ship it and put AI to work.');
         console.log('I fix bugs, and sometimes I cause them but I’m always learning.');
     }
 
@@ -34,8 +38,8 @@ class ConcreteEngineer extends AbstractEngineer {
 
 const engineer = new ConcreteEngineer(
     'Maxime Golfier',
-    'Software Engineer',
-    'creating impactful software'
+    'Freelance CTO profile: product, engineering, DevOps and AI',
+    'taking an idea all the way to production'
 );
 
 engineer.me();
