@@ -1,0 +1,82 @@
+name: Publish maxgfr.fr
+
+# The personal site is written in maxgfr/maxgfr.github.io. That repository cannot carry the
+# maxgfr.fr domain itself: GitHub would then move every maxgfr.github.io/<project>/ page along
+# with it, and one of them holds its visitors' data under that very address. So this one, whose
+# Pages site has no other use, builds the same source and serves it at https://maxgfr.fr/.
+#
+# A push over there cannot start a workflow here without a token, hence the schedule: a few
+# seconds an hour to compare two commits. To publish at once:
+#   gh workflow run site.yml -R maxgfr/maxgfr
+
+on:
+  schedule:
+    - cron: "23 * * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [master]
+    paths:
+      - ".github/workflows/site.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.compare.outputs.sha }}
+      changed: ${{ steps.compare.outputs.changed }}
+    steps:
+      - name: Compare the published commit with the latest one
+        id: compare
+        run: |
+          sha=$(git ls-remote https://github.com/maxgfr/maxgfr.github.io refs/heads/main | cut -f1)
+          [ -n "$sha" ] || { echo "The site's repository did not answer."; exit 1; }
+          live=$(curl -fsS -m 20 https://maxgfr.fr/version.txt || true)
+          echo "latest: $sha, published: ${live:-unknown}"
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$live" = "$sha" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+  build:
+    needs: check
+    if: needs.check.outputs.changed == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: maxgfr/maxgfr.github.io
+          ref: ${{ needs.check.outputs.sha }}
+
+      - uses: ./.github/actions/build
+
+      - name: Say which commit this is
+        env:
+          SHA: ${{ needs.check.outputs.sha }}
+        run: printf '%s' "$SHA" > public/version.txt
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: ./public
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
