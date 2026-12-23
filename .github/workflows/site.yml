@@ -80,3 +80,16 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+      # IndexNow: Bing, Yandex and others then read the pages again within hours. The key is
+      # public by design, it only proves that the caller can write to the site. A failure here
+      # changes nothing to the site, so it does not fail the run.
+      - name: Tell search engines
+        continue-on-error: true
+        run: |
+          key=137c726ed0e117564df6116eba7b3b5d
+          curl -fsS -m 20 --retry 3 https://maxgfr.fr/sitemap.xml |
+            grep -o '<loc>[^<]*</loc>' | sed 's/<[^>]*>//g' |
+            jq -Rn --arg key "$key" '{host: "maxgfr.fr", key: $key, urlList: [inputs]}' |
+            curl -fsS -m 20 -w '%{http_code}\n' -H 'Content-Type: application/json; charset=utf-8' \
+              --data-binary @- https://api.indexnow.org/indexnow
