@@ -92,7 +92,8 @@ function renderProjects(repos) {
 function replaceBlock(text, name, content) {
   const re = new RegExp(`(<!-- ${name}:START -->)[\\s\\S]*?(<!-- ${name}:END -->)`);
   if (!re.test(text)) throw new Error(`Marker block "${name}" not found in README.md`);
-  return text.replace(re, `$1\n${content}\n$2`);
+  // A function: in a string, the "$2" of a description such as "Saves $20" would stand for the end marker.
+  return text.replace(re, (_, start, end) => `${start}\n${content}\n${end}`);
 }
 
 async function main() {
