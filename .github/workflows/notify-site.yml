@@ -13,6 +13,9 @@ on:
       - ".github/projects.json"
   workflow_dispatch: {} # lets you trigger the ping manually too
 
+# The ping uses SITE_DISPATCH_TOKEN only; the repository's own token is not used.
+permissions: {}
+
 jobs:
   notify:
     runs-on: ubuntu-latest
