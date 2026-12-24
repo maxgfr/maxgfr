@@ -159,7 +159,7 @@ engineer.whatIDo();
 - **[pdfvault](https://github.com/maxgfr/pdfvault)**: PDF toolbox that never uploads your files: compress, merge, sign, OCR… · [site](https://pdfvault.maxgfr.fr/)
 - **[pixvault](https://github.com/maxgfr/pixvault)**: Photo toolbox that never uploads your photos, with on-device AI. · [site](https://pixvault.maxgfr.fr/)
 - **[verbatim](https://github.com/maxgfr/verbatim)**: Transcribe and edit audio and video in the browser, nothing uploaded. · [site](https://verbatim.maxgfr.fr/)
-- **[sealoffice](https://github.com/maxgfr/sealoffice)**: Encrypted Word, Excel and PowerPoint editor in the browser. · [demo](https://maxgfr.github.io/sealoffice)
+- **[sealoffice](https://github.com/maxgfr/sealoffice)**: Encrypted Word, Excel and PowerPoint editor in the browser. · [site](https://sealoffice.maxgfr.fr/)
 - **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)**: Analyze CSV files with AI, in the browser. · [site](https://csv-ai-analyzer.maxgfr.fr/)
 - **[db-schema-viewer](https://github.com/maxgfr/db-schema-viewer)**: Visualize and analyze a database schema from SQL, in the browser. · [site](https://db-schema-viewer.maxgfr.fr/)
 - **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)**: Rental property ROI calculator. · [site](https://real-estate-calculator.maxgfr.fr/)
