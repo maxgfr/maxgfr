@@ -106,8 +106,8 @@ engineer.whatIDo();
 <summary><strong>🛠️ CLIs & system tools</strong> · 15</summary>
 
 - **[andro](https://github.com/maxgfr/andro)**: Run Android apps from the macOS terminal on a disposable emulator (Rust).
-- **[brutifi](https://github.com/maxgfr/brutifi)**: WiFi security testing tool in Rust, for learning and authorized audits. · [site](http://brutifi.maxgfr.fr/)
-- **[rshc](https://github.com/maxgfr/rshc)**: Rust rewrite of SHC: compiles shell scripts into encrypted binaries. · [site](http://rshc.maxgfr.fr/)
+- **[brutifi](https://github.com/maxgfr/brutifi)**: WiFi security testing tool in Rust, for learning and authorized audits. · [site](https://brutifi.maxgfr.fr/)
+- **[rshc](https://github.com/maxgfr/rshc)**: Rust rewrite of SHC: compiles shell scripts into encrypted binaries. · [site](https://rshc.maxgfr.fr/)
 - **[subtool](https://github.com/maxgfr/subtool)**: All-in-one subtitle CLI: download, translate, convert, sync and more.
 - **[snatch](https://github.com/maxgfr/snatch)**: Video downloader: yt-dlp first, browser extraction for stubborn sites.
 - **[web-watcher](https://github.com/maxgfr/web-watcher)**: Bash script that watches APIs and websites and notifies you on changes.
