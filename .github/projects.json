@@ -167,6 +167,7 @@
       "repos": [
         "webslm",
         "pqbox",
+        "localkeep",
         "regressio",
         "similarities",
         "condorcet-winner",
@@ -436,6 +437,10 @@
     "pqbox": {
       "fr": "Chiffrement et signatures post-quantiques pour Rust, Python et JS.",
       "en": "Post-quantum encryption and signatures for Rust, Python and JS."
+    },
+    "localkeep": {
+      "fr": "Sauvegarde et synchro chiffrées pour applis web, sur ton GitHub ou ton S3.",
+      "en": "Encrypted backup and sync for web apps, on your own GitHub or S3."
     },
     "regressio": {
       "fr": "Bibliothèque TypeScript zéro-dépendance de régression et stats, moteur Rust/WASM.",
