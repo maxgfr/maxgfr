@@ -202,10 +202,11 @@ engineer.whatIDo();
 </details>
 
 <details>
-<summary><strong>📦 npm libraries & utilities</strong> · 15</summary>
+<summary><strong>📦 npm libraries & utilities</strong> · 16</summary>
 
 - **[webslm](https://github.com/maxgfr/webslm)**: Runs small Hugging Face language models in the browser, Node or a server (Rust/WASM). · [site](https://webslm.maxgfr.fr/)
 - **[pqbox](https://github.com/maxgfr/pqbox)**: Post-quantum encryption and signatures for Rust, Python and JS. · [site](https://pqbox.maxgfr.fr/)
+- **[localkeep](https://github.com/maxgfr/localkeep)**: Encrypted backup and sync for web apps, on your own GitHub or S3. · [demo](https://maxgfr.github.io/localkeep/)
 - **[regressio](https://github.com/maxgfr/regressio)**: Zero-dependency TypeScript regression and stats library, with a Rust/WASM engine. · [site](https://regressio.maxgfr.fr/)
 - **[similarities](https://github.com/maxgfr/similarities)**: Find similarities between arrays. · [npm](https://www.npmjs.com/package/similarities)
 - **[condorcet-winner](https://github.com/maxgfr/condorcet-winner)**: Condorcet voting algorithm in TypeScript. · [npm](https://www.npmjs.com/package/condorcet-winner)
