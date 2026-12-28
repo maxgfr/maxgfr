@@ -160,7 +160,7 @@ engineer.whatIDo();
 - **[pixvault](https://github.com/maxgfr/pixvault)**: Photo toolbox that never uploads your photos, with on-device AI. · [site](https://pixvault.maxgfr.fr/)
 - **[verbatim](https://github.com/maxgfr/verbatim)**: Transcribe and edit audio and video in the browser, nothing uploaded. · [site](https://verbatim.maxgfr.fr/)
 - **[sealoffice](https://github.com/maxgfr/sealoffice)**: Encrypted Word, Excel and PowerPoint editor in the browser. · [site](https://sealoffice.maxgfr.fr/)
-- **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)**: Analyze CSV files with AI, in the browser. · [site](https://csv-ai-analyzer.maxgfr.fr/)
+- **[csv-ai-analyzer](https://github.com/maxgfr/csv-ai-analyzer)**: Ask AI about a CSV or Excel file, in the browser, and share the analysis. · [site](https://csv-ai-analyzer.maxgfr.fr/)
 - **[db-schema-viewer](https://github.com/maxgfr/db-schema-viewer)**: Visualize and analyze a database schema from SQL, in the browser. · [site](https://db-schema-viewer.maxgfr.fr/)
 - **[real-estate-calculator](https://github.com/maxgfr/real-estate-calculator)**: Rental property ROI calculator. · [site](https://real-estate-calculator.maxgfr.fr/)
 - **[genpass](https://github.com/maxgfr/genpass)**: Password generator and encrypted vault that works offline. · [site](https://genpass.maxgfr.fr/)
