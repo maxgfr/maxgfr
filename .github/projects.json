@@ -387,8 +387,8 @@
       "en": "Map to get around, Google Maps-style, on open data: transit, bike, walking, even offline."
     },
     "csv-ai-analyzer": {
-      "fr": "Analyse des fichiers CSV par IA, dans le navigateur.",
-      "en": "Analyze CSV files with AI, in the browser."
+      "fr": "Interroge un fichier CSV ou Excel avec l'IA, dans le navigateur, et partage l'analyse.",
+      "en": "Ask AI about a CSV or Excel file, in the browser, and share the analysis."
     },
     "db-schema-viewer": {
       "fr": "Visualise et analyse un schéma de base de données depuis du SQL, dans le navigateur.",
