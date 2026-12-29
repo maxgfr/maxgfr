@@ -343,8 +343,8 @@
       "en": "Bash script that watches APIs and websites and notifies you on changes."
     },
     "package-checker.sh": {
-      "fr": "Scanne les projets JS à la recherche de paquets npm vulnérables.",
-      "en": "Scans JS projects for vulnerable npm packages."
+      "fr": "Script Bash qui trouve les dépendances vulnérables de 12 écosystèmes, hors ligne.",
+      "en": "Bash script that finds vulnerable dependencies in 12 ecosystems, offline."
     },
     "github-helpers": {
       "fr": "Scripts de maintenance GitHub : unstar en masse, clone d'org, nettoyage des forks, etc.",
