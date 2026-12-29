@@ -195,7 +195,7 @@ engineer.whatIDo();
 <summary><strong>📈 Trading & finance</strong> · 4</summary>
 
 - **[crible](https://github.com/maxgfr/crible)**: Self-hosted stock screener with transparent scores, no API keys. · [site](https://crible.maxgfr.fr/)
-- **[binance-historical](https://github.com/maxgfr/binance-historical)**: Fetch historical candles from the Binance API. · [npm](https://www.npmjs.com/package/binance-historical)
+- **[binance-historical](https://github.com/maxgfr/binance-historical)**: Fetch historical candles from the Binance API. · [site](https://binance-historical.maxgfr.fr/)
 - **[ai-strategy-backtester](https://github.com/maxgfr/ai-strategy-backtester)**: Describe a crypto strategy in plain English and backtest it.
 - **[supertrend](https://github.com/maxgfr/supertrend)**: SuperTrend indicator implementation. · [npm](https://www.npmjs.com/package/supertrend)
 
