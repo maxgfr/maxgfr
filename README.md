@@ -80,7 +80,7 @@ engineer.whatIDo();
 - **[nuee](https://github.com/maxgfr/nuee)**: Turns a group's laptops and phones into a private, short-lived cloud from one link. · [site](https://nuee.maxgfr.fr/)
 - **[codeindex](https://github.com/maxgfr/codeindex)**: Zero-dependency repo indexer: symbols, imports and link graph, as a CLI and MCP server. · [site](https://codeindex.maxgfr.fr/)
 - **[webindex](https://github.com/maxgfr/webindex)**: Turns any URL, document or video into clean, citable text, as a CLI and MCP server.
-- **[conforme](https://github.com/maxgfr/conforme)**: Syncs your AI coding config across Claude Code, Cursor and more (Rust).
+- **[conforme](https://github.com/maxgfr/conforme)**: Syncs your AI coding config across Claude Code, Cursor and more (Rust). · [site](https://conforme.maxgfr.fr/)
 - **[secretgate](https://github.com/maxgfr/secretgate)**: Local firewall that hides your secrets from coding agents before they reach the LLM.
 - **[scopelet](https://github.com/maxgfr/scopelet)**: Rust CLI skill that filters evidence locally before it reaches the model (Codex, Claude Code). · [site](https://scopelet.maxgfr.fr/)
 - **[sift](https://github.com/maxgfr/sift)**: Tells you which LLM quantization fits your machine and how fast it runs, before downloading (Rust).
@@ -111,7 +111,7 @@ engineer.whatIDo();
 - **[subtool](https://github.com/maxgfr/subtool)**: All-in-one subtitle CLI: download, translate, convert, sync and more.
 - **[snatch](https://github.com/maxgfr/snatch)**: Video downloader: yt-dlp first, browser extraction for stubborn sites.
 - **[web-watcher](https://github.com/maxgfr/web-watcher)**: Bash script that watches APIs and websites and notifies you on changes.
-- **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)**: Scans JS projects for vulnerable npm packages.
+- **[package-checker.sh](https://github.com/maxgfr/package-checker.sh)**: Bash script that finds vulnerable dependencies in 12 ecosystems, offline. · [site](https://package-checker.maxgfr.fr/)
 - **[github-helpers](https://github.com/maxgfr/github-helpers)**: GitHub maintenance scripts: bulk unstar, org clone, fork cleanup and more.
 - **[mattermost-helpers](https://github.com/maxgfr/mattermost-helpers)**: Mattermost from the terminal: mark all as read, clean up, send and export.
 - **[copyable-pdf](https://github.com/maxgfr/copyable-pdf)**: Makes scanned PDFs and photos searchable and copyable with local OCR.
